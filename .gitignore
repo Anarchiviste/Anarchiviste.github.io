@@ -85,3 +85,7 @@ run_api.sh
 run_frontend.sh
 run_main.sh
 .vscode
+
+# Jekyll
+
+_site
