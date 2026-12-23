@@ -10,6 +10,7 @@ layout: home
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Micro+5&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/css/custom.css' | relative_url }}">
+<link rel="icon" type="image/x-icon" href="{{'assets/ppassciiart.png' | relative_url}}">
 </head>
 
 <h1 class="maintitle">Anarchiviste</h1>

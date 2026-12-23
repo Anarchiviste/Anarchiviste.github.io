@@ -5,6 +5,10 @@ date: 2026-12-23
 categories: [professional]
 ---
 
+<head>
+<link rel="icon" type="image/x-icon" href="{{'assets/ppassciiart.png' | relative_url}}">
+</head>
+
 This tutorial is linked to the [IN-SHS](https://www.inshs.cnrs.fr/fr) formation for research engineer in humanities with this [gitlab repository](https://gitlab.com/Anarchiviste/Cnrs-formation-vision) that will evolve and change.
 
 # Downloading a little dataset using IIIF and AIKON
