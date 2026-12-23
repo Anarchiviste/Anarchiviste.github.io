@@ -1,54 +1,16 @@
 ---
 layout: page
-title:  "Curriculum vitæ"
-permalink: /about/
+title: Curriculum Vitae
+permalink: /cv
 ---
+
 <head>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Micro+5&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/css/custom.css' | relative_url }}">
 </head>
 
-<style>
-:root{
-    --pixelFont: "Micro 5", sans-serif ;
-    --titleFontSize : 500% ;
-}
-
-.publication{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    align-items: flex-start;
-}
-
-.publicationImage{
-    flex: 0 0 150px;
-}
-
-.publicationImage img {
-    display: block; 
-    width: 100%;
-    border-radius: 5px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.publicationImage a {
-    display: block; 
-    border-radius: 5px; 
-    overflow: hidden; 
-}
-
-.publicationImage a:hover img {
-    transform: scale(1.02);
-    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-}
-
-.maintitle{
-    font-family: var(--pixelFont);
-    font-size : var(--titleFontSize);
-}
-</style>
 
 <h1 class="maintitle">Who am I ?</h1>
 

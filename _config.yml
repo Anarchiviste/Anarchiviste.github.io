@@ -20,7 +20,7 @@
 
 title: Jules Musquin
 email: jules.musquin@obspm.fr
-baseurl: "" # the subpath of your site, e.g. /blog
+baseurl: ""
 url: "https://anarchiviste.github.io"
 
 # Build settings
@@ -29,6 +29,17 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-remote-theme
+
+collections:
+  personal:
+    output: true
+    permalink: /personal/:title/
+  professional:
+    output: true
+    permalink: /professional/:title/
+  academic:
+    output: true
+    permalink: /academic/:title/
 
 whitelist:
   - jekyll-feed
