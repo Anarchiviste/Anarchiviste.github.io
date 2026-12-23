@@ -5,6 +5,13 @@
     --subtitleFontSize : 400%;
 }
 
+/* Justification globale */
+.page-content p,
+.post-content p {
+  text-align: justify;
+  hyphens: auto;
+}
+
 /* Carte de publication */
 .publication{
     display: flex;

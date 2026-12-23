@@ -6,6 +6,7 @@ categories: [professional]
 ---
 
 <head>
+<link rel="stylesheet" href="{{ '/css/custom.css' | relative_url }}">
 <link rel="icon" type="image/x-icon" href="{{'assets/ppassciiart.png' | relative_url}}">
 </head>
 
