@@ -16,8 +16,7 @@ permalink: /cv
 
 <h1 class="maintitle">Who am I ?</h1>
 
-Currently a Master's student in Archival Studies and Digital Humanities (TNAH) at the École nationale des chartes, I work at the intersection of the humanities and computer science. I am involved in projects combining technological innovation and cultural transmission, focusing on peer-to-peer culture since the 2000s. I am seeking professional opportunities in the fields of data engineering and digital humanities.
-
+After a master in Archival Studies and Digital Humanities (TNAH) at the École nationale des chartes, I work at the intersection of the humanities and computer science. I am currently working on computer vision topics applied to the historical sciences and on machine learning and AI training for CNRS engineers. I am also involved in projects combining technological innovation and cultural transmission, focusing on peer-to-peer culture since the 2000s.
 ---
 <h1 class="maintitle">Experiences</h1>
 
